@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>نظام إدارة نواقص الماركت</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="premium-nav">
+        <div class="nav-container">
+            <div class="brand">
+                <div class="brand-icon">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <h1>نواقص بلس</h1>
+            </div>
+            <div class="nav-tabs">
+                <button id="btn-employee" class="tab-btn active">الموظف</button>
+                <button id="btn-admin" class="tab-btn">الإدارة</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="app-container">
+        <!-- شاشة الموظف -->
+        <section id="employee-view" class="view-section active">
+            <div class="glass-card">
+                <div class="card-header">
+                    <h2>تسجيل منتج جديد</h2>
+                    <p>أدخل بيانات الصنف الناقص بدقة ليتم توفيره</p>
+                </div>
+                
+                <form id="add-item-form">
+                    <div class="modern-input">
+                        <label for="itemName">اسم المنتج أو الباركود</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-barcode icon"></i>
+                            <input type="text" id="itemName" placeholder="مثال: حليب المراعي 1 لتر" required autocomplete="off">
+                        </div>
+                    </div>
+                    
+                    <div class="modern-input">
+                        <label for="itemCategory">قسم الماركت</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-border-all icon"></i>
+                            <select id="itemCategory" required>
+                                <option value="" disabled selected>-- اختر القسم --</option>
+                                <option value="البقالة الجافة">البقالة الجافة (أرز، مكرونة، سكر...)</option>
+                                <option value="الألبان والبيض">الألبان والبيض</option>
+                                <option value="المجمدات">المجمدات</option>
+                                <option value="المعلبات والصلصات">المعلبات والصلصات</option>
+                                <option value="المخبوزات">المخبوزات</option>
+                                <option value="السناكس والحلويات">السناكس والحلويات</option>
+                                <option value="المشروبات والعصائر">المشروبات والعصائر</option>
+                                <option value="المنظفات والورقيات">المنظفات والورقيات</option>
+                                <option value="العناية الشخصية">العناية الشخصية</option>
+                                <option value="الأدوات المنزلية">الأدوات المنزلية</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="modern-input">
+                        <label for="itemPriority">مستوى الأهمية</label>
+                        <div class="priority-options">
+                            <label class="radio-card normal">
+                                <input type="radio" name="priority" id="itemPriority" value="عادي" checked>
+                                <div class="radio-content">
+                                    <i class="fa-solid fa-clock"></i>
+                                    <span>عادي (للطلبية القادمة)</span>
+                                </div>
+                            </label>
+                            <label class="radio-card critical">
+                                <input type="radio" name="priority" value="حرج">
+                                <div class="radio-content">
+                                    <i class="fa-solid fa-bolt"></i>
+                                    <span>حرج (مطلوب فوراً)</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="premium-btn">
+                        <span>إرسال للإدارة</span>
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- شاشة الإدارة -->
+        <section id="admin-view" class="view-section">
+            <div class="glass-card admin-card">
+                <div class="admin-icon-wrapper">
+                    <i class="fa-brands fa-google-drive"></i>
+                </div>
+                <h3>لوحة الإدارة متصلة</h3>
+                <p>يتم مزامنة جميع الطلبات تلقائياً مع <strong>Google Sheets</strong> لضمان سرعة معالجة النواقص والتواصل مع الموردين.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
