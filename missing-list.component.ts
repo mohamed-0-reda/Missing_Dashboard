@@ -16,5 +16,6 @@ export class MissingListComponent {
     { name: 'حليب المراعي 1 لتر', category: 'الألبان والبيض', priority: 'حرج' },
     { name: 'أرز 5 كجم', category: 'البقالة الجافة', priority: 'عادي' },
     { name: 'سكر 1 كجم', category: 'البقالة الجافة', priority: 'عادي' },
+    { name: 'شوفان دوبيلا', category: 'البقالة الجافة', priority: 'عادي' }
   ];
 }
